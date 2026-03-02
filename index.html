@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forza Horizon 6 - Auto Dealer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-forza">FORZA</span>
+                <span class="logo-horizon">HORIZON 6</span>
+            </div>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="#home" class="nav-link">Главная</a></li>
+                <li class="nav-item"><a href="#catalog" class="nav-link">Каталог</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">О игре</a></li>
+                <li class="nav-item"><a href="page.html" class="nav-link">Нейросеть</a></li>
+            </ul>
+            
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="sakura-petals" id="sakuraContainer"></div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">FORZA</span>
+                <span class="title-line highlight">HORIZON 6</span>
+            </h1>
+            <p class="hero-subtitle">Япония ждет тебя</p>
+            <p class="hero-text">Выбирай свой автомобиль из эксклюзивной коллекции</p>
+            <a href="#catalog" class="btn-primary">Смотреть авто</a>
+        </div>
+        
+        <div class="torii-gate">
+            <div class="torii-top"></div>
+            <div class="torii-left"></div>
+            <div class="torii-right"></div>
+            <div class="torii-middle"></div>
+        </div>
+    </header>
+
+    <!-- Catalog Section -->
+    <section class="catalog" id="catalog">
+        <div class="section-title">
+            <h2>КАТАЛОГ АВТОМОБИЛЕЙ</h2>
+            <div class="title-line-decor"></div>
+        </div>
+        
+        <div class="cars-grid">
+            <!-- Car 1 -->
+            <div class="car-card">
+                <div class="car-image" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);">
+                    <div class="car-badge">NEW</div>
+                    <img src="https://avatars.mds.yandex.net/i?id=30d709bbe096a7b336340cfe57de0fce46693173-8496972-images-thumbs&n=13" alt="Rimac Nevera">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Rimac Nevera</h3>
+                    <p class="car-class">Класс: S+</p>
+                    <div class="car-specs">
+                        <span><i class="speed">⚡</i> 1.85с</span>
+                        <span><i class="power">🔥</i> 1914 л.с.</span>
+                    </div>
+                    <div class="car-price">
+                        <span class="price-label">Цена:</span>
+                        <span class="price-value">2,400,000 CR</span>
+                    </div>
+                    <button class="btn-buy" onclick="window.location.href='1.html'">
+    Купить сейчас
+</button>
+                </div>
+            </div>
+
+            <!-- Car 2 -->
+            <div class="car-card">
+                <div class="car-image" style="background: linear-gradient(135deg, #2d132c 0%, #801336 100%);">
+                    <img src="https://avatars.mds.yandex.net/i?id=e002d693e1bf2db2651450d230e9597b7dead88b-8351914-images-thumbs&n=13" alt="Porsche 911">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Porsche 911 GT3 RS</h3>
+                    <p class="car-class">Класс: A</p>
+                    <div class="car-specs">
+                        <span><i class="speed">⚡</i> 3.0с</span>
+                        <span><i class="power">🔥</i> 520 л.с.</span>
+                    </div>
+                    <div class="car-price">
+                        <span class="price-label">Цена:</span>
+                        <span class="price-value">850,000 CR</span>
+                    </div>
+                    <button class="btn-buy">Купить сейчас</button>
+                </div>
+            </div>
+
+            <!-- Car 3 -->
+            <div class="car-card featured">
+                <div class="car-image" style="background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);">
+                    <div class="car-badge hot">HOT</div>
+                    <img src="https://avatars.mds.yandex.net/i?id=e6ffca0a51b455ad3fac5438af2290b63ea57281-16547823-images-thumbs&n=13" alt="Lamborghini">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Lamborghini Aventador SVJ</h3>
+                    <p class="car-class">Класс: S</p>
+                    <div class="car-specs">
+                        <span><i class="speed">⚡</i> 2.8с</span>
+                        <span><i class="power">🔥</i> 770 л.с.</span>
+                    </div>
+                    <div class="car-price">
+                        <span class="price-label">Цена:</span>
+                        <span class="price-value">1,200,000 CR</span>
+                    </div>
+                    <button class="btn-buy">Купить сейчас</button>
+                </div>
+            </div>
+
+            <!-- Car 4 -->
+            <div class="car-card">
+                <div class="car-image" style="background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);">
+                    <img src="https://avatars.mds.yandex.net/i?id=bd741114d500f47684848ed55709c0992c6323be-6888117-images-thumbs&n=13" alt="Chevrolet Corvette">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Chevrolet Corvette Z06</h3>
+                    <p class="car-class">Класс: A</p>
+                    <div class="car-specs">
+                        <span><i class="speed">⚡</i> 2.6с</span>
+                        <span><i class="power">🔥</i> 670 л.с.</span>
+                    </div>
+                    <div class="car-price">
+                        <span class="price-label">Цена:</span>
+                        <span class="price-value">950,000 CR</span>
+                    </div>
+                    <button class="btn-buy">Купить сейчас</button>
+                </div>
+            </div>
+
+            <!-- Car 5 -->
+            <div class="car-card">
+                <div class="car-image" style="background: linear-gradient(135deg, #c94b4b 0%, #4b134f 100%);">
+                    <img src="https://avatars.mds.yandex.net/i?id=e72f050b1c1794ccc444020d2d6e369c_l-4510207-images-thumbs&n=13" alt="Nissan GT-R">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Nissan GT-R Nismo</h3>
+                    <p class="car-class">Класс: A</p>
+                    <div class="car-specs">
+                        <span><i class="speed">⚡</i> 2.7с</span>
+                        <span><i class="power">🔥</i> 600 л.с.</span>
+                    </div>
+                    <div class="car-price">
+                        <span class="price-label">Цена:</span>
+                        <span class="price-value">780,000 CR</span>
+                    </div>
+                    <button class="btn-buy">Купить сейчас</button>
+                </div>
+            </div>
+
+            <!-- Car 6 -->
+            <div class="car-card">
+                <div class="car-image" style="background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);">
+                    <div class="car-badge limited">LIMITED</div>
+                    <img src="https://avatars.mds.yandex.net/i?id=4185627b35c86ddfde867f4f6c7a118d6971ceac-9036108-images-thumbs&n=13" alt="Mazda RX-7">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Mazda RX-7 Spirit R</h3>
+                    <p class="car-class">Класс: B</p>
+                    <div class="car-specs">
+                        <span><i class="speed">⚡</i> 5.1с</span>
+                        <span><i class="power">🔥</i> 280 л.с.</span>
+                    </div>
+                    <div class="car-price">
+                        <span class="price-label">Цена:</span>
+                        <span class="price-value">450,000 CR</span>
+                    </div>
+                    <button class="btn-buy">Купить сейчас</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <h2>ДОБРО ПОЖАЛОВАТЬ В ЯПОНИЮ</h2>
+            <p>Forza Horizon 6 переносит вас в страну восходящего солнца. Исследуйте живописные горы Фудзи, неоновые улицы Токио и древние храмы Киото на самых быстрых автомобилях мира.</p>
+            <div class="features">
+                <div class="feature">
+                    <span class="feature-icon">🏔️</span>
+                    <h3>Открытый мир</h3>
+                    <p>Исследуй Японию</p>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">🚗</span>
+                    <h3>500+ авто</h3>
+                    <p>Эксклюзивные модели</p>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">🎮</span>
+                    <h3>Мультиплеер</h3>
+                    <p>Гоняй с друзьями</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span>FORZA HORIZON 6</span>
+            </div>
+            <p>&copy; 2026 Playground Games. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Hamburger menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(n => n.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
+        }));
+
+        // Sakura petals animation
+        function createSakuraPetal() {
+            const petal = document.createElement('div');
+            petal.className = 'sakura-petal';
+            petal.style.left = Math.random() * 100 + 'vw';
+            petal.style.animationDuration = Math.random() * 3 + 2 + 's';
+            petal.style.opacity = Math.random();
+            document.getElementById('sakuraContainer').appendChild(petal);
+            
+            setTimeout(() => {
+                petal.remove();
+            }, 5000);
+        }
+
+        setInterval(createSakuraPetal, 300);
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
